@@ -1,6 +1,6 @@
 Want to contribute?  Great!  Here's how you jump in and come up to speed.
 
-_Devs_
+## Devs
 * Lead Dev is  Jeff Yam 
 * Click here to view The Github Project Plan and Volunteer!
     * Look in the TODO Column
@@ -15,7 +15,7 @@ _Devs_
 * Link to current production site (if avail)
 * Link to Dev Code of Contribution
 
-_Design_
+## Designers
 * Click here to view The Github Project Plan and Volunteer!
     * Look in the Backlog Column
     * volunteer for ones tagged “MVP” and “UX Design"
@@ -27,7 +27,7 @@ _Design_
 * Link to current production site (if avail)
 * Download the local version (link to Readme for Local Version)
 
-_Project / Product_
+## Project / Product / Marketing
 * Product Manger is {{Slack name}}
 * Click here to view The Github Project Plan and Volunteer!
     * Take a look at 
