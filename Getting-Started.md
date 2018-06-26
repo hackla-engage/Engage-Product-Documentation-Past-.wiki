@@ -17,7 +17,7 @@ _Future_
 
 ## Never Participated in an Open Source Project?  Check these out
 * https://opensource.guide/how-to-contribute/
-* #Engage Code of Contribution 
+* [#Engage Code of Contribution](https://github.com/hackla-engage/Getting-Started-With-Engage/wiki/Code-of-Contribution) 
 
 ## What Can I Do Now? I Want to Start Contributing!
 _Devs_
