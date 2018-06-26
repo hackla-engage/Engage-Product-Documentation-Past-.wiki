@@ -5,10 +5,11 @@
 ## What Platform Is it For?
 Originally the team considered a mobile app, but the team decided the MVP will be a responsive web app  
 
-##  What Technologies & Frameworks Does It Use?
+##  What Technologies, Techniques & Frameworks Does It Use?
 _Current_
 * React
-* Django
+* Python using Django
+* Web Scraping
 * Semantic 
 
 _Future_ 
