@@ -20,7 +20,7 @@ _Future_
 * [#Engage Code of Contribution](https://github.com/hackla-engage/Getting-Started-With-Engage/wiki/Code-of-Contribution) 
 
 ## What Can I Do Now? I Want to Start Contributing!
-
+New here?  Visit our [How Do I Contribute? Page](https://github.com/hackla-engage/Getting-Started-With-Engage/wiki/How-Do-I-Contribute-to-%23Engage%3F--Where-do-I-Start%3F) for general tips and links to open issues, mockups, videos, & more
 
 ## Uhhh…Who can I Ask for Help?
 * Dev — Name
