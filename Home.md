@@ -1,11 +1,11 @@
-## **## What Problem does it Solve?**
+## ** What Problem does it Solve?**
 * City of Santa Monica has trouble collecting emailed opinions on council agenda items and aggregating the data into reports
 * City of Santa Monica would like to empower more people to engage with issues they care about
 
-**## What Platform Is it For?**
-Responsive Web App?  iOS? Android?  Open Source ML API?  
+## ** What Platform Is it For?**
+Originally the team considered a mobile app, but the team decided the MVP will be a responsive web app  
 
-**## What Technologies & Frameworks Does It Use?**
+## ** What Technologies & Frameworks Does It Use?**
 _Current_
 * React
 * Django
@@ -13,11 +13,11 @@ _Current_
 Future 
 * Tensor Flow (example…not actual)
 
-**## Never Participated in an Open Source Project?  Check these out**
+## ** Never Participated in an Open Source Project?  Check these out**
 * https://opensource.guide/how-to-contribute/
 * #Engage Code of Contribution 
 
-_## What Can I Do Now? I Want to Start Contributing!_
+**## What Can I Do Now? I Want to Start Contributing!**
 _Devs_
 * Lead Dev is  Jeff Yam 
 * Click here to view The Github Project Plan and Volunteer!
@@ -60,7 +60,7 @@ _Project / Product_
 * Link to current production site (if avail)
 * Download the local version (link to Readme for Local Version)
 
-Uhhh…Who can I Ask for Help?
+**## Uhhh…Who can I Ask for Help?**
 * Dev — Name
 * Design & Product — Name
 
