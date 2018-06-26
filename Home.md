@@ -1,4 +1,4 @@
-## What Problem does it Solve?
+## What is the #Engage Project? What Problem does it Solve?
 * City of Santa Monica has trouble collecting emailed opinions on council agenda items and aggregating the data into reports
 * City of Santa Monica would like to empower more people to engage with issues they care about
 
