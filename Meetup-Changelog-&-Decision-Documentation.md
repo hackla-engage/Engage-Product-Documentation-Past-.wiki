@@ -5,6 +5,7 @@ ie:
 **Meeting June 25, 2018**
 * Met with Stephanie
 * Decided to Register Position on Proposal not Action
+* Agreed on Mockups
 * Decided not to add tagging to MVP
 * Decided to compile reports into PDFs (individual by item) 12:01 PM PST the day of meeting and send to council
 * Postponed account registration for after MVP
