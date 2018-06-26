@@ -10,8 +10,9 @@ _Current_
 * React
 * Django
 * Semantic 
-Future 
-* Tensor Flow (example…not actual)
+
+_Future_ 
+* Machine Learning
 
 ## Never Participated in an Open Source Project?  Check these out
 * https://opensource.guide/how-to-contribute/
