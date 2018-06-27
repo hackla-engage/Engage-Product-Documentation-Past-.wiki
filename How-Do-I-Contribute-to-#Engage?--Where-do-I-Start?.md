@@ -13,14 +13,14 @@ Want to contribute?  Great!  Here's how you jump in and come up to speed.
 * Link to Dev Branching & PR Instructions 
 * Download the local version (link to Readme for Local Version)
 * Link to current production site (if avail)
-* Link to Dev Code of Contribution
+* [Visit the Code of Contribution (Dev Section)](https://github.com/hackla-engage/Getting-Started-With-Engage/wiki/Code-of-Contribution)
 
 ## Designers
 * Click here to view The Github Project Plan and Volunteer!
     * Look in the Backlog Column
     * volunteer for ones tagged “MVP” and “UX Design"
     * Move it into the “In Progress Column"
-* Link to Design Code of Contribution
+* [Visit the Code of Contribution (Scroll to Design Section)](https://github.com/hackla-engage/Getting-Started-With-Engage/wiki/Code-of-Contribution)
 * Here is our Sketch UI Kit
 * Link to Clickable Prototype 
 * Link to User Profiles
@@ -31,7 +31,7 @@ Want to contribute?  Great!  Here's how you jump in and come up to speed.
 * Product Manger is {{Slack name}}
 * Click here to view The Github Project Plan and Volunteer!
     * Take a look at 
-* Link to Product Code of Contribution
+* [Visit the Code of Contribution (Product Portion)](https://github.com/hackla-engage/Getting-Started-With-Engage/wiki/Code-of-Contribution)
 * Link to Current Requirements Doc
 * Link to Long Term Roadmap
 * Link to User Profiles
