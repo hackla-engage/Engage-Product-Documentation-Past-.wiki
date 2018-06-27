@@ -8,8 +8,8 @@ Want to contribute?  Great!  Here's how you jump in and come up to speed.
     * Move it into the “In Progress Column"
     * When you are done, submit a PR  (click here to read our PR rules)
 * Our Repos
-    * Front End
-    * Back End
+    * [Front End Repo](https://github.com/hackla-engage/engage-client)
+    * [Back End Repo](https://github.com/hackla-engage/engage-backend)
 * Link to Dev Branching & PR Instructions 
 * Download the local version (link to Readme for Local Version)
 * Link to current production site (if avail)
