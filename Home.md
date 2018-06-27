@@ -27,5 +27,3 @@ New here?  Visit our [How Do I Contribute? Page](https://github.com/hackla-engag
 * Design & Product — Name
 
 
-Setting Up Your Project:
-Tasks
