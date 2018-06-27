@@ -1,5 +1,4 @@
-## Agenda:
-Meeting with a member of the Council office
+## Agenda:  Meeting with a member of the Council office
 
 
 Meeting with a member of the Council office
